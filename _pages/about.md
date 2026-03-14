@@ -26,6 +26,10 @@ redirect_from:
 
 **⭐ English Articles**
 
+1. **Yao H** and Liu Y. Evolutionary Game Analysis of Healthcare Data Governance in China’s Experimental Data Trading Pilots. *npj Digital Medicine*, 2025, 8(1): 562.
+
+1. **Yao H**, Li C, Shi X, Peng B, Kang Z，Sun J and Liu Y. Quality Evaluation of Health Information on Platform for Internet Retail of Prescription Medicines in China: An Observational Study of the Case of Paroxetine. *BMC Medical Informatics and Decision Making*, 2026.
+   
 1.  **Yao H**, Liao Z, Zhang X, Zhang X, Li M, You L and Liu Y (2024) A comprehensive survey of the clinical trial landscape on digital therapeutics. *Heliyon*. 2024 Aug 30;10(16). 
    
 1.  **Yao H**, Ma R, Sun Q, Zhao J, Li Y, Bao T and Li T. Knowledge, Attitudes and Practices Regarding Sexual Health Among Chinese Medical Students: A Multicenter Cross-Sectional Study. *BMC Medical Education*, 2025, 25(1): 1-12.
@@ -34,12 +38,18 @@ redirect_from:
         
 1.  Qiu Y#, **Yao H#**, Ren P, Tian X and You M. Regulatory Sandbox Expansion: Exploring the Leap from Fintech to Medical Artificial Intelligence. *Intelligent Oncolog*.2025.
 
+1.  Han W, Guo X, **Yao H**, Zhu J and Liu Y. AI-powered Electronic Health Record system and patient satisfaction: A difference-in-differences approach based on national surveys in China during 2016 to 2021. *NEJM Catalyst Innovations in Care Delivery*, 2025, 6(s1): CAT. 25.0195.
+
 1.  You M, Xiao Y, **Yao H**, Tian X, Shi L and Qiu Y. Evaluation and Regulation of Medical AI Applications in China. *Chinese Medical Sciences Journal*, 2025, 40(1): 3-8.
+
+1.  Li M, Chen Y, Chen X, **Yao H** and You L. Impact of digital therapeutics for the management in adult diabetes patients: a meta-analysis of randomized controlled trials. *Journal of Medical Internet Research*, 2025, 27: e70428.
 
    
 
 **⭐ Chinese Articles**
 
+1.  **Yao H**, Zhang X, Liu Y. Research on the pooling and mutual assistance mechanism of my country's basic medical security system [J]. *Health Economics Research*, 2026, 43(02):14-20.
+   
 1.  **Yao H**, Yu Q, Ma Z, Liu Y. Progress and Challenges of Digital Formalism in Medical Insurance Governance [J]. *China Medical Insurance*, 2024, (07):51-61.
    
 1.  **Yao H**, Liu Y. Technological Transformation and Social Challenges of the Metaverse in the Health System [J]. *Medicine and Society*, 2024, 37(02):7-11.
@@ -61,6 +71,7 @@ redirect_from:
 <a id="awards"></a>
 ## 🔖 Awards and Honors
 
+-   *2025.10*  National Scholarship for Doctoral Students
 -   *2024.12*  First Prize in the Health and Medical Big Data Theme Competition of the 2nd National Digital Health Innovation Application Competition
 -   *2024.10*  Third Prize in the 2024 National Smart Medical Insurance Competition
 -   *2024.10*  National Scholarship for Doctoral Students
