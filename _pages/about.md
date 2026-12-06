@@ -26,29 +26,26 @@ redirect_from:
 
 **⭐ English Articles**
 
-1. **Yao H** and Liu Y. Evolutionary Game Analysis of Healthcare Data Governance in China’s Experimental Data Trading Pilots. *npj Digital Medicine*, 2025, 8(1): 562.
+1. **Yao H** and Liu Y. Evolutionary Game Analysis of Healthcare Data Governance in China’s Experimental Data Trading Pilots. *npj Digital Medicine*, 2025, 8(1): 562. DOI:10.1038/s41746-025-01950-2
 
-1. **Yao H**, Li C, Shi X, Peng B, Kang Z，Sun J and Liu Y. Quality Evaluation of Health Information on Platform for Internet Retail of Prescription Medicines in China: An Observational Study of the Case of Paroxetine. *BMC Medical Informatics and Decision Making*, 2026.
+1. **Yao H**, Li C, Shi X, et al. Quality Evaluation of Health Information on Platform for Internet Retail of Prescription Medicines in China: An Observational Study of the Case of Paroxetine. *BMC Medical Informatics and Decision Making*, 2026, 26(1): 93. DOI:10.1186/s12911-026-03386-4
    
-1.  **Yao H**, Liao Z, Zhang X, Zhang X, Li M, You L and Liu Y (2024) A comprehensive survey of the clinical trial landscape on digital therapeutics. *Heliyon*. 2024 Aug 30;10(16). 
-   
-1.  **Yao H**, Ma R, Sun Q, Zhao J, Li Y, Bao T and Li T. Knowledge, Attitudes and Practices Regarding Sexual Health Among Chinese Medical Students: A Multicenter Cross-Sectional Study. *BMC Medical Education*, 2025, 25(1): 1-12.
+1. **Yao H**, Liao Z, Zhang X, et al. A comprehensive survey of the clinical trial landscape on digital therapeutics. *Heliyon*. 2024 Aug 30;10(16). DOI:10.1016/j.heliyon.2024.e36115
+
+1. **Yao H**,et al. Knowledge, Attitudes and Practices Regarding Sexual Health Among Chinese Medical Students: A Multicenter Cross-Sectional Study. *BMC Medical Education*, 2025, 25(1): 1-12. DOI:10.1186/s12909-025-07286-5
+
+1. Qiu Y#, **Yao H#**, Ren P, et al. Digital Healthy Aging in China: Current Landscape and the Way Forward. *Health Care Science*, 2026. DOI:10.1002/hcs2.70097
+
+1. Qiu Y#, **Yao H#**, Ren P, et al. Regulatory Sandbox Expansion: Exploring the Leap from Fintech to Medical Artificial Intelligence. *Intelligent Oncology*, 2025, 1(2): 120-127. DOI:10.1016/j.intonc.2025.03.001
         
-1.  Hao J, **Yao H**, Kong L and Liu Y (2024) The work relative value estimation assessment in China: an empirical research for common surgical procedures. *Front. Public Health*. 12:1385616.
-        
-1.  Qiu Y#, **Yao H#**, Ren P, Tian X and You M. Regulatory Sandbox Expansion: Exploring the Leap from Fintech to Medical Artificial Intelligence. *Intelligent Oncolog*.2025.
-
-1.  Han W, Guo X, **Yao H**, Zhu J and Liu Y. AI-powered Electronic Health Record system and patient satisfaction: A difference-in-differences approach based on national surveys in China during 2016 to 2021. *NEJM Catalyst Innovations in Care Delivery*, 2025, 6(s1): CAT. 25.0195.
-
-1.  You M, Xiao Y, **Yao H**, Tian X, Shi L and Qiu Y. Evaluation and Regulation of Medical AI Applications in China. *Chinese Medical Sciences Journal*, 2025, 40(1): 3-8.
-
-1.  Li M, Chen Y, Chen X, **Yao H** and You L. Impact of digital therapeutics for the management in adult diabetes patients: a meta-analysis of randomized controlled trials. *Journal of Medical Internet Research*, 2025, 27: e70428.
 
    
 
 **⭐ Chinese Articles**
 
-1.  **Yao H**, Zhang X, Liu Y. Research on the pooling and mutual assistance mechanism of my country's basic medical security system [J]. *Health Economics Research*, 2026, 43(02):14-20.
+1.  **Yao H#**, Zhuo N, Zhang R, Han W, Liu Y. Medical Insurance Payment Mechanisms Guiding Healthcare Resource Allocation and Governance Transformation——A Case Study of Anyang City, Henan Province [J]. *China Medical Insurance*, 2026,(10):70-80. [Cover Article](https://mp.weixin.qq.com/s/P2SzGZNxfwtUkbEAW5wd5A)
+
+1.  **Yao H**, Zhang X, Liu Y. Research on the pooling and mutual assistance mechanism of my country's basic medical security system [J]. *Health Economics Research*, 2026, 43(02):14-20. [Cover Article](https://mp.weixin.qq.com/s/jQELuhea2LnxHpokWHpijg)
    
 1.  **Yao H**, Yu Q, Ma Z, Liu Y. Progress and Challenges of Digital Formalism in Medical Insurance Governance [J]. *China Medical Insurance*, 2024, (07):51-61.
    
@@ -64,13 +61,13 @@ redirect_from:
    
 1.  Qiu Y, **Yao H**, Ren P, Gu X. Unleashing the Multiplicative Effect of "Three Medical" Data Elements [J]. *Chinese Health*, 2024(05):66-67.
    
-1.  Zhang X, **Yao H**, Liu Y. Research on the Development of Remote Blood Pressure Management Models [J]. *Chinese Journal of Chronic Disease Prevention and Control*, 2025, 33(01):66-70.
 
 
 
 <a id="awards"></a>
 ## 🔖 Awards and Honors
 
+-   *2026.10*  National Scholarship for Doctoral Students
 -   *2025.10*  National Scholarship for Doctoral Students
 -   *2024.12*  First Prize in the Health and Medical Big Data Theme Competition of the 2nd National Digital Health Innovation Application Competition
 -   *2024.10*  Third Prize in the 2024 National Smart Medical Insurance Competition
@@ -87,7 +84,7 @@ redirect_from:
 ## 🧑‍💻 Practical Experience
 
 -   *2023.05 - 2023.08*      JD.com- [JD Health](https://www.jdh.com/)- Internet Medical Department     **Intern (student)**
--   *2024.02 - Present*      China National Health Development Research Center [(CNHDRC)](http://www.nhei.cn/)    **Intern Researcher**
+-   *2024.02 - 2026.08*      China National Health Development Research Center [(CNHDRC)](http://www.nhei.cn/)    **Intern Researcher**
 
 <a id="skills"></a>
 ## 🕹️ My Skill Set
